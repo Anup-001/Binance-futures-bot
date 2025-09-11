@@ -23,7 +23,7 @@ This is a basic trading bot for Binance Futures testnet built with Python.
     ```
 4. Run the bot:
     ```
-    python bot.py
+    trading-bot.py
     ```
 
 ## Warning
