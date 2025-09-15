@@ -7,6 +7,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+logging.basicConfig(filename='bot.log', level=logging.INFO)
+logging.info('This is a log message')
+
 class BasicBot:
     def __init__(self, api_key, api_secret, testnet=True):
         self.logger = self.setup_logger()
