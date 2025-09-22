@@ -25,9 +25,9 @@ This is a basic trading bot for Binance Futures testnet built with Python.
     ```
     trading-bot.py
     ```
-
 Note: On Binance Futures Testnet, orders may not get filled (i.e., executedQty = 0) due to lack of matching liquidity. This behavior is expected and does not indicate a problem in the bot logic.
 
 ## Warning
 
 **For educational use only. Do not use with real funds.**
+  
