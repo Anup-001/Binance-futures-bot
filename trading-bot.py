@@ -51,8 +51,6 @@ class BasicBot:
             return None
 
 def main():
-    # api_key = input('Enter API Key: ')
-    # api_secret = input('Enter API Secret: ')
     api_key = os.getenv("API_KEY")
     api_secret = os.getenv("API_SECRET")
     bot = BasicBot(api_key, api_secret)
